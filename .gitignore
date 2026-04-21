@@ -4,6 +4,10 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+### COMMON ###
+nginx-1.18.0/
+
+
 ### STS ###
 .apt_generated
 .classpath
